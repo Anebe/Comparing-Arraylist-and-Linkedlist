@@ -1,0 +1,32 @@
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+out/
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+# Não ignorar o wrapper (importante para outros rodarem sem instalar o gradle na máquina)
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Python / Ambiente Virtual
+# =========================
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# =========================
+# Dados e Resultados do Benchmark
+# =========================
+# O CSV gerado dinamicamente
+benchmark_results.csv
+
+# Os vídeos gerados (evita lotar o GitHub com arquivos pesados)
+*.mp4
+*.gif
